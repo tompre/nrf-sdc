@@ -54,5 +54,5 @@ critical-section = "1.2.0"
 rand_core = "0.9"
 embedded-io = "0.7"
 embedded-io-async = "0.7"
-bt-hci = "0.10"
+bt-hci = { git = "https://github.com/tompre/bt-hci", rev = "ef3a3ee36221a1e669f5e301e49b4a08213f22bc" }
 bt-hci-transport = "0.1"

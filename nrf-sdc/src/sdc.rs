@@ -1288,6 +1288,7 @@ mod le {
     sdc_cmd!(LeSetEventMask => sdc_hci_cmd_le_set_event_mask(x));
     sdc_cmd!(LeReadBufferSize => sdc_hci_cmd_le_read_buffer_size() -> y);
     sdc_cmd!(LeReadLocalSupportedFeatures => sdc_hci_cmd_le_read_local_supported_features() -> y);
+    sdc_cmd!(LeReadAllLocalSupportedFeatures => sdc_hci_cmd_le_read_all_local_supported_features() -> y);
     sdc_cmd!(LeSetRandomAddr => sdc_hci_cmd_le_set_random_address(x));
     sdc_cmd!(LeCreateConnCancel => sdc_hci_cmd_le_create_conn_cancel());
     sdc_cmd!(LeReadFilterAcceptListSize => sdc_hci_cmd_le_read_filter_accept_list_size() -> y);

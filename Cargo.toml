@@ -21,6 +21,7 @@ opt-level = 'z'
 overflow-checks = false
 
 [patch.crates-io]
+bt-hci = { git = "https://github.com/tompre/bt-hci", rev = "ef3a3ee36221a1e669f5e301e49b4a08213f22bc" }
 #embassy-executor = { path = "../embassy/embassy-executor" }
 #embassy-nrf = {path = "../embassy/embassy-nrf"}
 #embassy-sync = {path = "../embassy/embassy-sync"}
